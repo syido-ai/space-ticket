@@ -7,7 +7,7 @@
 <div align="center">为日常记录而设计的简单程序，支持自动导入与整理火车票，并以卡包的方式展示</div>
 
 > [!NOTE]
-> 你可以在这里下载应用：[下载链接](https://github.com/syido-ai/space/releases)。本应用是[应用空间](https://github.com/syido-ai/space)的一部分，源代码合并在[其仓库](https://github.com/syido-ai/space)中，本页仅作为介绍页面。
+> 你可以在这里下载应用：[下载链接](https://github.com/syido-ai/space/releases)。本应用是[空间站](https://github.com/syido-ai/space)的一部分，源代码合并在[其仓库](https://github.com/syido-ai/space)中，本页仅作为介绍页面。
 
 ## ✨ 主要功能
 
